@@ -22,5 +22,5 @@ Below table explains what are the `results_cell` in details:
 |5|mean absolute error for piecewise fit|1*1 vector|Mean absolute error for NITA piecewise fit.
 |6|noise|1*1 vector|Noise of the given time series. 
 |7|rises|(n-1)*1 vector|Differences between adjacent elements in coefficient set. 
-|8|runs|(n-1)*1 vector|Differences between adjacent elements in knot set in the unit of discrete days. 
+|8|runs|(n-1)*1 vector|Differences between adjacent elements in knot set in the unit of distribute date. 
 |9|runs_days|(n-1)*1 vector|Differences between adjacent elements in knot set in the unit of calendar days. 
