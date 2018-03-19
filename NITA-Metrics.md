@@ -27,7 +27,7 @@ The `computeMtrics` takes in 3 regular arguments (`results_cell` , `vi_change_th
 
 `run_thres`: the user defined threshold for the duration of a disturbance which should be given in days. The value should reflect the nature of the disturbance, for example a typical forest fire event may happen relatively fast so a threshold of 60 days might be ideal.  
 
-'recovery': the optional argument that control the function whether to compute recovery metrics or not. The argument can be a number or a piece of string (e.g., 'recovery'). If the argument is provided, the function then calculate the recovery value for 2 years and for 4 years.  
+`recovery`: the optional argument that control the function whether to compute recovery metrics or not. The argument can be a number or a piece of string (e.g., 'recovery'). If the argument is provided, the function then calculate the recovery value for 2 years and for 4 years.  
 
 Note the function for now only cares about first disturbance in the time series, any scenarios assuming having multiple disturbances may end up with getting some metrics that do not make sense at all. 
 
