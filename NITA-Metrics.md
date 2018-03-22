@@ -44,6 +44,6 @@ Below table lists what are the in `metrics_cell` in details:
 |7|coeff_nadir|1*1 vector|the lowest value of that disturbance
 |8|post_dist_slp|1*1 vector|slope of the next segament right after the first disturbance 
 |9|post_dist_mag|1*1 vector|magnitude of the next segament right after the first disturbance 
-|10|recov_4yr|1*1 vector|4 years recovery value after first disturbance  
-|11|recov_2yr|1*1 vector|2 years recovery value after first disturbance  
+|10|recov_2yr|1*1 vector|2 years recovery value after first disturbance  
+|11|recov_4yr|1*1 vector|4 years recovery value after first disturbance  
 |12|thres_year|1*1 vector|The year that value meets vi_thres
