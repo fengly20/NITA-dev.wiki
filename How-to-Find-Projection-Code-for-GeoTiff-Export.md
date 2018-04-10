@@ -67,7 +67,7 @@ Then we copy the term and do a web page search (`ctrl+f`) as below:
 
 ![](https://github.com/fengly20/NITA-dev/blob/master/docs/wiki_pics/1.jpg)
 
-So the projection code we need to find for GeoTiff export is `32607`. 
+So the projection code we wanted for GeoTiff export is `32607`. 
 
 
 
