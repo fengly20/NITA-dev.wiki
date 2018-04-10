@@ -1,6 +1,6 @@
 A projection code is needed when exporting GeoTiff in MATLAB, which is subject to change depending on the location of study area. Using a wrong projection code may result in spatial mismatch of the exported GeoTiff file. Below demonstrate a simple way of finding appropriate projection code using information from input image stack. 
 
-1. Find projection information 
+## Find projection information 
 
 First we need to find the projection information from the input image stack using MATLAB function `geotiffinfo`. 
 
@@ -49,7 +49,7 @@ info =
           GeoTIFFTags: [1×1 struct]
 ```
 
-2. Find the projection code
+## Find the projection code
 
 From above printed information, we can find the projection coordinate system used for input image stack is `WGS 84 / UTM zone 7N` in line `PCS`. Next step is to find the projection code corresponding to the `WGS 84 / UTM zone 7N`. We use below website to find the code: 
 
