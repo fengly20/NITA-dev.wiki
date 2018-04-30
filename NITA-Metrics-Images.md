@@ -1,6 +1,6 @@
 As mentioned in [NITA Metrics](https://github.com/fengly20/NITA-dev/wiki/NITA-Metrics) page, the metrics computation is performed for each pixel in your image stack thus each pixel has a set of metrics as disturbance date, disturbance magnitude, and etc. (if there's a disturbance). Just know metrics for each pixel may not be very intuitive and easy to interpret, so a set of `metric image functions` are provided to create `metric images` -- a spatial map that shows interested metric for the image stack extent. Some of the `metric images` may contain direct information of desired landscape dynamics while some others are more for diagnostic purposes. Below is a complete list of available easy-to-get `metric images`:  
 
-### Metrics images: 
+### Production metrics images: 
 
 * disturbance date image: 
 
