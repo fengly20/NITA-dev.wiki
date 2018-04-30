@@ -6,11 +6,11 @@ As mentioned in [NITA Metrics](https://github.com/fengly20/NITA-dev/wiki/NITA-Me
 
   Three options are available for the disturbance date image: 
 
-    * 'beginning': return start date of disturbance as disturbance date
+    * `'beginning'`: return start date of disturbance as disturbance date
 
-    * 'end': return end date of disturbance as disturbance date 
+    * `'end'`: return end date of disturbance as disturbance date 
 
-    * 'middle': return mid date between start date and end date of disturbance as disturbance date
+    * `'middle'`: return mid date between start date and end date of disturbance as disturbance date
 
 * disturbance duration image  
 
@@ -34,11 +34,11 @@ As mentioned in [NITA Metrics](https://github.com/fengly20/NITA-dev/wiki/NITA-Me
 
   Also, three options are available for return values: 
   
-    * 'diff' -- return the difference between start date and end date 
+    * `'diff'` -- return the difference between start date and end date 
  
-    * 'change_percent' -- return the difference in percentage between start date and end date 
+    * `'change_percent'` -- return the difference in percentage between start date and end date 
 
-    * 'value' -- return the vi value on end date 
+    * `'value'` -- return the vi value on end date 
   
 * recovery images 
 
@@ -46,11 +46,11 @@ As mentioned in [NITA Metrics](https://github.com/fengly20/NITA-dev/wiki/NITA-Me
 
   Also, three options are available for return values: 
   
-    * 'diff' -- return the difference between disturbance nadir date and recovery date  
+    * `'diff'` -- return the difference between disturbance nadir date and recovery date  
  
-    * 'change_percent' -- return the difference in percentage between disturbance nadir date and recovery date  
+    * `'change_percent'` -- return the difference in percentage between disturbance nadir date and recovery date  
 
-    * 'value' -- return the vi value on the recovery date 
+    * `'value'` -- return the vi value on the recovery date 
   
 * recovery comparison image  
 
@@ -72,11 +72,3 @@ As mentioned in [NITA Metrics](https://github.com/fengly20/NITA-dev/wiki/NITA-Me
 * tail image (last date vi image)
 
 * sum rises image (sum of absolute rises)
-
-
-
-
- 
-
-
- 
