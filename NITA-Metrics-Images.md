@@ -16,7 +16,7 @@ As mentioned in [NITA Metrics](https://github.com/fengly20/NITA-dev/wiki/NITA-Me
 
 * disturbance magnitude image 
 
-* disturbance slop image
+* disturbance slope image
 
 * post disturbance slope image 
 
