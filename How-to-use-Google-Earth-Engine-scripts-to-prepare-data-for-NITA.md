@@ -22,8 +22,6 @@ And the script will show up like below:
 
 (1) Click the link to open points data extraction script on Google Earth Engine Code Editor: https://code.earthengine.google.com/d79afafe3102a5043bdb84e3fd58da41
 
-And the script will show up like below: 
-
 (2) In the code editor, find section `0. user inputs`. Sub-section `0.1 points` allows you to change path to your point asset and the distance for buffering. Sub-section `0.2 time` allows you to change start time and end time of desired time series data. 
 
 (3) After done with adjusting user input parameters, click `run` bottom located on the upper-right corner of the code editor. If no error message shows up in console, there will be several tasks generated in `Tasks` tab. Click the `RUN` bottom next to the generated tasks and adjust as desired in the pop-up window. By default the output files will be saved to the the root folder of connected account's Google Drive. 
