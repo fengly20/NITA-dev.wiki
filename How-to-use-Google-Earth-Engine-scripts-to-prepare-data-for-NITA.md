@@ -8,15 +8,15 @@ Refer below sections for the usage of different scripts for points extraction an
 
 And the script will show up like below: 
 
-![](https://github.com/fengly20/NITA-dev/blob/master/docs/wiki_pics/2.jpg)
+![](https://github.com/fengly20/NITA-dev/blob/master/docs/wiki_pics/2.JPG)
 
 (2) In the code editor, find section `0. user inputs`. Sub-section `0.1 points` allows you to change path to your point asset (`OBJECTID` is an must have column in the attributes) and the distance for buffering. Sub-section `0.2 time` allows you to change start time and end time of desired time series data. 
 
-![](https://github.com/fengly20/NITA-dev/blob/master/docs/wiki_pics/3.jpg)
+![](https://github.com/fengly20/NITA-dev/blob/master/docs/wiki_pics/3.JPG)
 
 (3) After done with adjusting user input parameters, click `run` bottom located on the upper-right corner of the code editor. If no error message shows up in console, there will be one task generated in `Tasks` tab. Click the `RUN` bottom next to the generated task and adjust as desired in the pop-up window. By default the output file will be saved to the the root folder of connected account's Google Drive. 
 
-![](https://github.com/fengly20/NITA-dev/blob/master/docs/wiki_pics/4.jpg)
+![](https://github.com/fengly20/NITA-dev/blob/master/docs/wiki_pics/4.JPG)
   
 ## Image stack extraction 
 
@@ -26,4 +26,4 @@ And the script will show up like below:
 
 (2) In the code editor, find section `0. user inputs`. Sub-section `0.1 points` allows you to change path to your point asset and the distance for buffering. Sub-section `0.2 time` allows you to change start time and end time of desired time series data. 
 
-(3) After done with adjusting user input parameters, click `run` bottom located on the upper-right corner of the code editor. If no error message shows up in console, there will be several tasks generated in `Tasks` tab. Click the `RUN` bottom next to the generated tasks and adjust as desired in the pop-up window. By default the output file will be saved to the the root folder of connected account's Google Drive. 
+(3) After done with adjusting user input parameters, click `run` bottom located on the upper-right corner of the code editor. If no error message shows up in console, there will be several tasks generated in `Tasks` tab. Click the `RUN` bottom next to the generated tasks and adjust as desired in the pop-up window. By default the output files will be saved to the the root folder of connected account's Google Drive. 
